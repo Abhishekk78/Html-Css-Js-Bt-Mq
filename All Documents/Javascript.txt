@@ -1,9 +1,12 @@
-javscript introduction -> JavaScript (JS) is a versatile, lightweight,
+ * Introduction of js 
+ -> JavaScript (JS) is a versatile, lightweight,
  and high-level programming language primarily known for driving the interactivity 
  and dynamic behavior of web pages. Along with HTML (content and structure) and 
  CSS (styling), JavaScript completes the three core pillars of web development
+ 
+*  Variables in js 
 
-Variables -> var,let,const
+ Variables -> var,let,const
 datatpes :Primitives and non-primitives,object.
 -> Primitives : Number,Bigint
 -> non-primitives : String,Boolean,Null,undefined,Symbol
@@ -15,3 +18,268 @@ how to check type of Variables -> typeof(var)
 var -> redeclare & reassign done 
 let  not done redeclare & reassign done
 const -> both are not allowed redeclare & reassign 
+
+*  Type convertion in js  
+
+  Type Convertion -> Two type of convertion 
+->  implicit (automatically convert by systtem) / explicit convertion (User do manually convertion)
+
+ *  Function in js 
+
+  The function is when you write onece and then call every time it is called function .
+ Function is a block of code then it is perform specific task . 
+ it is you to allow orgnize,reuse,modularize code .
+  They can take input from users, perform  specific task/ action and gives us to return  outputs . 
+
+  * Types of Functions
+
+Two types of function -> 1. Built-in Function 2. User-define Function .
+
+  1. Named Function 2. Anonymous Function 3. Function Expression 4. Arrow Function (ES6) 5. Immediately Invoked Function Expression (IIFE)
+  6. Callback Functions 7. Constructor Function  8. Async Function 9. Generator Function 10. Recursive Function 11. Higher-Order Function
+  12. Nested Functions 13. Pure Functions 14. Rest Parameter Function 
+
+*  control flow statements 
+
+-> Control flow statements in JavaScript control the order in which code is executed. These statements allow you to make decisions, repeat tasks, and jump between parts of a program based on specific conditions.
+
+1.  if statement  2. if...else Statement 3. if...else if...else 4.Switch Statement 5. for Loop 6. while Loop 7. do...while Loop 
+8. Ternary Operator or Conditional Operator
+
+1. if statement -> if statement execute code when specified conditions is true 
+2. if-else statement -> if statement execute code when specified conditions is true  or else statement is provide  an alternate block of code to execute if the condition is false.
+3. if...else if...else ->  The if...else if...else statement is used when you want to handle multiple conditions.
+4. Switch Statement -> The switch statement evaluates an expression and executes a block of code based on matching cases. It provides an alternative to long if-else chain.
+5. for Loop  -> The for loop is used when the number of iterations is known.
+6. while Loop -> The while loop runs as long as the condition is true.
+7. do-while Loop -> The do...while loop executes the block at least once, even if the condition is false.
+8. Ternary Operator or Conditional Operator -> n some programming languages, a ternary operator is used to assign a value to a variable based on a condition.
+
+*  String in js 
+
+-> A JavaScript String is a sequence of characters, typically used to represent text.
+-> In JavaScript, there is no character type (Similar to Python and different from C, C++ and Java), so a single character string is used when we need a character.
+->  Like Java and Python, strings in JavaScript are immutable.
+
+* Array in JS  : []
+-> A JavaScript array is an ordered, zero-indexed collection used to store multiple values in a single variable. 
+-> Unlike arrays in some other languages, JavaScript arrays are dynamically sized and can hold mixed data types—such as numbers,
+ strings, booleans, objects, and even other arrays
+
+*  Array Methods 
+
+ Array length
+Array toString()
+Array at()
+Array join()
+Array pop()
+Array push()
+Array shift()
+Array unshift()
+Array isArray()
+Array delete
+Array concat()
+Array copyWithin()
+Array flat()
+Array slice()
+Array splice()
+Array toSpliced()
+
+*  Object ins Js  : {}
+
+-> In JavaScript, an object is a non-primitive data type used to store collections of key-value pairs,
+ allowing you to group related data and functions together into a single entity.
+
+
+ * Destructuring and spread in array/object 
+ -> JavaScript's Destructuring extracts values out of arrays or objects into distinct variables, 
+ -> while the Spread Operator (...) expands iterables or object properties into new structures or function arguments.
+
+ 1. Destructuring Array 
+
+Destructuring extracts properties or elements using a syntax that mirrors array literals (`[]`) and object literals (`{}`).
+
+1.  Array Destructuring
+
+Array destructuring unpacks values **by position (index)**.
+
+2. Object Destructuring
+
+Object destructuring unpacks values **by key name**.
+
+
+ 2. Spread Operator (`...`)
+
+The spread operator unpacks elements or properties into an array, object, or function argument list.
+
+1. Array Spread
+
+Used for shallow cloning, combining arrays, or passing array elements to functions.
+
+2.  Object Spread
+
+Used for shallow cloning and merging objects. Later keys overwrite earlier keys with identical names.
+
+
+* Dom (Document object model)
+-> The JavaScript HTML DOM (Document Object Model) represents the structure of an HTML document as a tree of objects.  
+-> It allows JavaScript to interact with and modify the content and elements of a webpage dynamically.
+-> By using the DOM, JavaScript can access and manipulate HTML elements, attributes, and styles. 
+-> DOM manipulation enables updating the content, structure, or styling of a page without reloading the webpage.
+
+*  Features of JavaScript DOM
+ 1. Tree Structure: Represents the HTML document as a hierarchical tree of nodes.
+2. Element Access: Provides methods to select elements such as getElementById, getElementsByTagName, and querySelector.
+3. Dynamic Manipulation: Allows changing content, attributes, and styles dynamically.
+4. Event Handling: Supports handling user interactions like clicks and keyboard events.
+
+
+1.  getElementById()
+
+-> Retrieves an element by its id.
+
+2. getElementsByClassName()
+
+-> Returns a collection of elements with a specified class.
+
+3. getElementsByTagName()
+
+-> Selects elements by their tag name.
+
+4. querySelector()
+
+-> Returns the first element matching a CSS selector.
+
+5. querySelectorAll()
+
+->  Returns all elements matching a CSS selector.
+
+
+* Modify the dom 
+
+6. innerHtml 
+
+-> Reads or sets the full HTML markup inside an element, including tags and spacing. 
+Passing raw user input to innerHTML creates a Cross-Site Scripting (XSS) security risk because
+ the browser executes any injected scripts.
+
+7. innerText
+
+-> Reads or sets only the visible, human-readable text rendered on the screen. 
+According to MDN Web Docs, it respects CSS styling—ignoring hidden elements—and triggers
+ an expensive browser reflow to calculate layout.
+
+8. textContent 
+
+-> Reads or sets the raw text of an element and all its descendants directly from the DOM source.
+ It includes hidden elements, <script> tags, 
+ and raw indentation, making it the fastest
+  and safest choice for plain text
+
+
+* DOM Events in JavaScript
+
+-> DOM Events are actions or occurrences that happen in HTML elements,
+ such as clicking a button, typing a key, moving a mouse, or submitting a form.
+
+ *  Types of dom  event
+
+ -> There are four type of dom event 
+
+ 1. Mouse Events
+ 2. Keyboard Events 
+ 3. Form Events
+ 4. Window Events
+
+ 1. Mouse Event 
+
+ 1. onclick ->	Executes when an element is clicked.
+ 2. ondblclick ->	Executes when an element is double-clicked.
+ 3. onmousedown ->	Executes when the mouse button is pressed.
+ 4. onmouseup	-> Executes when the mouse button is released.
+ 5. onmouseover	->  Executes when the mouse moves over an element.
+ 6. onmouseout	-> Executes when the mouse leaves an element.
+ 7. onmousemove	->  Executes when the mouse moves over an element.
+ 8. oncontextmenu	-> Executes when the right mouse button is clicked
+
+
+ 2. Keyboard Events
+
+ 1. onkeydown ->	Executes when a keyboard key is pressed.
+ 2. onkeyup ->	Executes when a keyboard key is released.
+
+
+ 3.  Form Events
+
+ 1. onchange	-> Executes when an input value changes and is committed.
+ 2. oninput ->	Executes whenever the input value changes.
+ 3. onfocus ->	Executes when an input gets focus.
+ 4. onblur ->	Executes when an input loses focus.
+ 5. onsubmit ->	Executes when a form is submitted.
+ 6. onreset	-> Executes when a form is reset.
+ 7. onselect ->	Executes when text is selected in an input.
+
+ 4. Window Events
+
+ 1. onload ->	Executes when the page finishes loading.
+ 2. onresize	-> Executes when the browser window is resized.
+ 3.onscroll	-> Executes when the page is scrolled.
+ 4. onunload	-> Executes when the document is being unloaded.
+ 5. onbeforeunload ->	Executes before the page is unloaded.
+
+
+how to take  input from user  
+
+-> using prompt() this is the way to take input from user 
+
+
+how to handle form 
+
+let name = document.getElementById("uname").value
+create element -> document.createElement("p")
+
+show name 
+
+output.append
+
+one time show output  
+
+output.innerHTML = ""
+
+..............................................................................................................................
+
+ (*) synchronous JavaScript : 
+
+ -> Synchronous JavaScript means code executes one line at a time, in order. The next line waits until the current line finishes.
+ -> its block the code during the code executtion  it is called backing-js. 
+
+ (*) Asynchronous JavaScript : 
+
+ -> Asynchronous JavaScript allows certain operations to start and finish later without blocking the execution of other code.
+ -> it is not block the code during executtion of code it is called non-blocking js. 
+ -> E.g. setTimeout(), setInterval() is example of async js  
+
+
+(*) Callstack and Sidestack :  
+
+callstak -> call stack is check synchronous code is exist or not. If it is then it is execute code.  other wise it is wait for to check side stak.
+sidestack ->  side stack is check Asynchronous code is exist or not.If it is then it is execute code .other wise it is go to the main stack.
+mainstack -> it is firstly run synchronous code and then after it is run Asynchronous code.  
+
+
+
+
+(*) Difference between synchronous and Asynchronous :
+
+-> Synchronous	                            Asynchronous
+...................................................................................................
+Executes code line by line.	                Allows tasks to finish later.
+Waits for the current task.	                Doesn't block while waiting for supported async tasks.
+Blocking execution can occur.	              Allows other code to continue.
+Simple to understand.	                      Useful for time-consuming operations.
+Uses normal function calls.               	Uses callbacks, promises, async/await.
+Example: Normal calculations.               Example: API calls, timers, file operations.
+
+(*) What is Callback in js :
+
+-> Callback is a fucntion that is pass as an argument to another function and after call it. it is call Callback function  
